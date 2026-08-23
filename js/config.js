@@ -79,7 +79,7 @@ const CONFIG = {
     {
       id: "technology",
       label: "TECHNOLOGY",
-      feedUrl: "https://techcrunch.com/feed/",
+      feedUrl: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
       count: 7,
       column: 2,
       barColor: "#264d73",
@@ -87,7 +87,7 @@ const CONFIG = {
     {
       id: "science",
       label: "SCIENCE &amp; THE WIRE",
-      feedUrl: "https://hnrss.org/frontpage",
+      feedUrl: "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
       count: 7,
       column: 2,
       barColor: "#4d3319",
@@ -95,7 +95,7 @@ const CONFIG = {
     {
       id: "sports",
       label: "SPORTS",
-      feedUrl: "https://www.espn.com/espn/rss/news",
+      feedUrl: "https://www.cbssports.com/rss/headlines/",
       count: 8,
       column: 3,
       barColor: "#003366",
