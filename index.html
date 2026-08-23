@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1000" />
+<title>The Smythe Report — News &amp; Markets Wire</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="page">
+
+  <!-- Utility bar -->
+  <div id="utilitybar">
+    <span id="clock">--:--:--</span>
+    <span class="sep">|</span>
+    <span id="today"></span>
+    <span class="sep">|</span>
+    <a href="#" onclick="location.reload();return false;">Refresh</a>
+    <span class="sep">|</span>
+    <a href="mailto:smythewhyte@gmail.com">Contact the Desk</a>
+    <span id="hitcounter-wrap">Visitor No. <span id="hitcounter">000000</span></span>
+  </div>
+
+  <!-- Masthead -->
+  <div id="masthead">
+    <h1 id="sitename">The Smythe Report</h1>
+    <div id="tagline">NEWS &amp; MARKETS — STRAIGHT OFF THE WIRE</div>
+  </div>
+
+  <hr class="thick" />
+
+  <!-- Market ticker -->
+  <div id="tickerbar">
+    <div id="tickerLabel">MARKETS&nbsp;&raquo;</div>
+    <div id="tickerScroll"><span id="tickerTrack">Loading ticker…</span></div>
+  </div>
+
+  <hr />
+
+  <!-- Top / banner headline -->
+  <div id="bannerHeadline">
+    <span class="tag">TOP STORY:</span>
+    <a id="bannerLink" href="#">Loading top story…</a>
+  </div>
+
+  <div id="configBanner"></div>
+
+  <hr class="thick" />
+
+  <!-- Dense multi-column news grid, built as a real table (old-school on purpose) -->
+  <table id="newsgrid" cellpadding="0" cellspacing="0" border="0">
+    <tr>
+      <td class="gridcol" id="col1" valign="top"></td>
+      <td class="gridspacer"></td>
+      <td class="gridcol" id="col2" valign="top"></td>
+      <td class="gridspacer"></td>
+      <td class="gridcol" id="col3" valign="top"></td>
+    </tr>
+  </table>
+
+  <hr class="thick" />
+
+  <!-- Footer -->
+  <div id="footer">
+    <p>
+      &copy; <span id="year"></span> The Smythe Report. Headlines link to original publishers; all content property of respective sources.<br />
+      This page aggregates public RSS feeds and does not claim authorship of linked material.
+    </p>
+    <p class="joke">Best viewed at 1024&times;768. No cookies were harmed in the making of this page.</p>
+  </div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
